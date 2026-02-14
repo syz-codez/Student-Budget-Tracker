@@ -1,2 +1,2 @@
 # Student-Budget-Tracker
-A Java console application that manages monthly expenses and budget alerts using arrays and methods.
+Built this over semester break to practice Java Methods and Array manipulation. It helps students track monthly spending and alerts them if they go over budget.
